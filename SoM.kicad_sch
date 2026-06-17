@@ -1,0 +1,7055 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f18af4aa-4f15-430e-b622-fad43a55af57")
+	(paper "A2")
+	(title_block
+		(title "KrabbaPC")
+		(date "2026-06-15")
+		(rev "A")
+		(company "KrabbaTek")
+	)
+	(lib_symbols
+		(symbol "Latte Panda:LattePanda_Mu"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "A"
+				(at -38.1 133.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LattePanda_Mu"
+				(at 38.1 133.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Module_LattePanda:LattePanda_Module_H8.0mm_Horizontal"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "A micro computing module with x86 processer, RAM and eMMC."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "lattepanda mu x86 compute module"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*LattePanda*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LattePanda_Mu_1_0"
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "68"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "71"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "74"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "77"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "80"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "83"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "86"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "89"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "92"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "95"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "98"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "101"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "107"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "110"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "113"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "116"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "135"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "136"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "151"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "158"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "167"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "170"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "181"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "182"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "188"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "189"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "194"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "195"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "200"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "201"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "206"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "207"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "212"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "213"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "218"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "219"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "224"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "225"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "230"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "231"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "236"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "237"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "242"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "243"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "248"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "249"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LattePanda_Mu_1_1"
+				(rectangle
+					(start -38.1 132.08)
+					(end 38.1 -132.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -35.56 114.3) (xy 0 114.3)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -35.56 71.12) (xy 0 71.12)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -35.56 27.94) (xy 0 27.94)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -35.56 -15.24) (xy 0 -15.24)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -35.56 -53.34) (xy 0 -53.34)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -35.56 -91.44) (xy 0 -91.44)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 116.84) (xy 0 -127)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 116.84) (xy 35.56 116.84)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 76.2) (xy 35.56 76.2)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 63.5) (xy 35.56 63.5)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 15.24) (xy 35.56 15.24)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 35.56 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -12.7) (xy 35.56 -12.7)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -22.86) (xy 35.56 -22.86)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -45.72) (xy 35.56 -45.72)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -68.58) (xy 35.56 -68.58)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -97.79) (xy 35.56 -97.79)
+					)
+					(stroke
+						(width 0)
+						(type dash_dot)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "HSIO A"
+					(at -15.24 92.71 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "HSIO B"
+					(at -15.24 49.53 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "HSIO C"
+					(at -15.24 21.59 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "USB 2.0"
+					(at -15.24 2.54 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "DDI B"
+					(at -15.24 -34.29 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "TCP 0"
+					(at -15.24 -72.39 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "TCP 1"
+					(at -15.24 -110.49 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "SuperIO"
+					(at 0 123.19 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "PCIe\nAux Signals"
+					(at 15.24 92.71 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "USB 2.0"
+					(at 15.24 69.85 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "GPIO"
+					(at 15.24 40.64 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "UART"
+					(at 15.24 6.35 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "SMBus"
+					(at 15.24 -7.62 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "SMLink"
+					(at 15.24 -17.78 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "I2C"
+					(at 15.24 -34.29 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "SPI"
+					(at 15.24 -57.15 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "Audio"
+					(at 15.24 -83.82 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(text "MIPI CSI-2"
+					(at 15.24 -115.57 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 129.54 0)
+					(length 2.54)
+					(name "~{PWRBTN}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 127 180)
+					(length 2.54)
+					(name "FAN1_PWM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 127 0)
+					(length 2.54)
+					(name "~{RSTBTN}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 124.46 180)
+					(length 2.54)
+					(name "FAN1_TAC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 124.46 0)
+					(length 2.54)
+					(name "SLS_S0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 121.92 180)
+					(length 2.54)
+					(name "FAN2_PWM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 121.92 0)
+					(length 2.54)
+					(name "SLS_S3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 119.38 180)
+					(length 2.54)
+					(name "FAN2_TAC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 129.54 180)
+					(length 2.54)
+					(name "TSENSE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 119.38 0)
+					(length 2.54)
+					(name "SIO_UART_TX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -134.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 116.84 0)
+					(length 2.54)
+					(name "SIO_UART_RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 111.76 0)
+					(length 2.54)
+					(name "HSIO0_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 109.22 0)
+					(length 2.54)
+					(name "HSIO0_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 106.68 0)
+					(length 2.54)
+					(name "HSIO0_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 104.14 0)
+					(length 2.54)
+					(name "HSIO0_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 101.6 0)
+					(length 2.54)
+					(name "HSIO1_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 99.06 0)
+					(length 2.54)
+					(name "HSIO1_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 96.52 0)
+					(length 2.54)
+					(name "HSIO1_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 93.98 0)
+					(length 2.54)
+					(name "HSIO1_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 91.44 0)
+					(length 2.54)
+					(name "HSIO2_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 88.9 0)
+					(length 2.54)
+					(name "HSIO2_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 86.36 0)
+					(length 2.54)
+					(name "HSIO2_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 83.82 0)
+					(length 2.54)
+					(name "HSIO2_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 81.28 0)
+					(length 2.54)
+					(name "HSIO3_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 78.74 0)
+					(length 2.54)
+					(name "HSIO3_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 76.2 0)
+					(length 2.54)
+					(name "HSIO3_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 73.66 0)
+					(length 2.54)
+					(name "HSIO3_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 68.58 0)
+					(length 2.54)
+					(name "HSIO8_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 66.04 0)
+					(length 2.54)
+					(name "HSIO8_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 63.5 0)
+					(length 2.54)
+					(name "HSIO8_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 60.96 0)
+					(length 2.54)
+					(name "HSIO8_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 58.42 0)
+					(length 2.54)
+					(name "HSIO9_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 55.88 0)
+					(length 2.54)
+					(name "HSIO9_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 53.34 0)
+					(length 2.54)
+					(name "HSIO9_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 50.8 0)
+					(length 2.54)
+					(name "HSIO9_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 48.26 0)
+					(length 2.54)
+					(name "HSIO10_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 45.72 0)
+					(length 2.54)
+					(name "HSIO10_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 43.18 0)
+					(length 2.54)
+					(name "HSIO10_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 40.64 0)
+					(length 2.54)
+					(name "HSIO10_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 38.1 0)
+					(length 2.54)
+					(name "HSIO11_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 35.56 0)
+					(length 2.54)
+					(name "HSIO11_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 33.02 0)
+					(length 2.54)
+					(name "HSIO11_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 30.48 0)
+					(length 2.54)
+					(name "HSIO11_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 25.4 0)
+					(length 2.54)
+					(name "HSIO6_TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 22.86 0)
+					(length 2.54)
+					(name "HSIO6_TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 20.32 0)
+					(length 2.54)
+					(name "HSIO6_RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 17.78 0)
+					(length 2.54)
+					(name "HSIO6_RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "66"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 12.7 0)
+					(length 2.54)
+					(name "USB2_P1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "67"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 15.24 0)
+					(length 2.54)
+					(name "USB2_P1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "69"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 0 0)
+					(length 2.54)
+					(name "USB2_P4+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "70"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -2.54 0)
+					(length 2.54)
+					(name "USB2_P4-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "72"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 7.62 0)
+					(length 2.54)
+					(name "USB2_P2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "73"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 10.16 0)
+					(length 2.54)
+					(name "USB2_P2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "75"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -5.08 0)
+					(length 2.54)
+					(name "USB2_P7+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "76"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -7.62 0)
+					(length 2.54)
+					(name "USB2_P7-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "78"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 2.54 0)
+					(length 2.54)
+					(name "USB2_P3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "79"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 5.08 0)
+					(length 2.54)
+					(name "USB2_P3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "81"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -10.16 0)
+					(length 2.54)
+					(name "USB2_P8+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "82"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -12.7 0)
+					(length 2.54)
+					(name "USB2_P8-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "84"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 107.95 180)
+					(length 2.54)
+					(name "REFCLK0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "85"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 105.41 180)
+					(length 2.54)
+					(name "REFCLK0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 92.71 180)
+					(length 2.54)
+					(name "REFCLK3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "88"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 90.17 180)
+					(length 2.54)
+					(name "REFCLK3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "90"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 102.87 180)
+					(length 2.54)
+					(name "REFCLK1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "91"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 100.33 180)
+					(length 2.54)
+					(name "REFCLK1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "93"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 87.63 180)
+					(length 2.54)
+					(name "REFCLK4+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "94"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 85.09 180)
+					(length 2.54)
+					(name "REFCLK4-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "96"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 97.79 180)
+					(length 2.54)
+					(name "REFCLK2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "97"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 95.25 180)
+					(length 2.54)
+					(name "REFCLK2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "99"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 81.28 180)
+					(length 2.54)
+					(name "~{CLKREQ3}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "100"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 78.74 180)
+					(length 2.54)
+					(name "~{CLKREQ4}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "102"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 114.3 180)
+					(length 2.54)
+					(name "~{WAKE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "103"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -10.16 180)
+					(length 2.54)
+					(name "~{SMB_ALERT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "104"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 111.76 180)
+					(length 2.54)
+					(name "~{PLTRST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "105"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -7.62 180)
+					(length 2.54)
+					(name "SMB_CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "106"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -5.08 180)
+					(length 2.54)
+					(name "SMB_DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "108"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 71.12 180)
+					(length 2.54)
+					(name "USB2_P5-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "109"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 73.66 180)
+					(length 2.54)
+					(name "USB2_P5+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "111"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 68.58 180)
+					(length 2.54)
+					(name "USB2_P6+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "112"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 66.04 180)
+					(length 2.54)
+					(name "USB2_P6-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "114"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 134.62 270)
+					(length 2.54)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "115"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 60.96 180)
+					(length 2.54)
+					(name "~{PROCHOT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "117"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 29.21 180)
+					(length 2.54)
+					(name "GPP_F16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "118"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 58.42 180)
+					(length 2.54)
+					(name "GPP_E0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "119"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 31.75 180)
+					(length 2.54)
+					(name "GPP_F15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "120"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 55.88 180)
+					(length 2.54)
+					(name "GPP_A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "121"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 34.29 180)
+					(length 2.54)
+					(name "GPP_F14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "122"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 53.34 180)
+					(length 2.54)
+					(name "GPP_B14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "123"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 36.83 180)
+					(length 2.54)
+					(name "GPP_F13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "124"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 50.8 180)
+					(length 2.54)
+					(name "GPP_B11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "125"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 39.37 180)
+					(length 2.54)
+					(name "GPP_F12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "126"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 48.26 180)
+					(length 2.54)
+					(name "TPM_IRQ"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "127"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 25.4 180)
+					(length 2.54)
+					(name "GPP_D0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "128"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 45.72 180)
+					(length 2.54)
+					(name "~{USB_OC}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "129"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 22.86 180)
+					(length 2.54)
+					(name "GPP_D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "130"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 43.18 180)
+					(length 2.54)
+					(name "SUSCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "131"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 20.32 180)
+					(length 2.54)
+					(name "GPP_D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "132"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -66.04 180)
+					(length 2.54)
+					(name "~{BIOS_SEL}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "133"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 17.78 180)
+					(length 2.54)
+					(name "GPP_D3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "134"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 12.7 180)
+					(length 2.54)
+					(name "UART0_RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "137"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 0 180)
+					(length 2.54)
+					(name "UART2_TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "138"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 10.16 180)
+					(length 2.54)
+					(name "UART0_TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "139"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 2.54 180)
+					(length 2.54)
+					(name "UART2_RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "140"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 7.62 180)
+					(length 2.54)
+					(name "UART1_RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "141"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -43.18 180)
+					(length 2.54)
+					(name "I2C5_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "142"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 5.08 180)
+					(length 2.54)
+					(name "UART1_TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "143"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -40.64 180)
+					(length 2.54)
+					(name "I2C5_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "144"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -15.24 180)
+					(length 2.54)
+					(name "SML1_DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "145"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -38.1 180)
+					(length 2.54)
+					(name "I2C4_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "146"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -17.78 180)
+					(length 2.54)
+					(name "SML1_CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "147"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -35.56 180)
+					(length 2.54)
+					(name "I2C4_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "148"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -20.32 180)
+					(length 2.54)
+					(name "~{SML1_ALERT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "149"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -33.02 180)
+					(length 2.54)
+					(name "I2C3_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "150"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -30.48 180)
+					(length 2.54)
+					(name "I2C3_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "152"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -58.42 180)
+					(length 2.54)
+					(name "SPI_IO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "153"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -27.94 180)
+					(length 2.54)
+					(name "I2C2_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "154"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -48.26 180)
+					(length 2.54)
+					(name "SPI_CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "155"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -25.4 180)
+					(length 2.54)
+					(name "I2C2_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "156"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -63.5 180)
+					(length 2.54)
+					(name "~{SPI_CS2}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "157"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -50.8 180)
+					(length 2.54)
+					(name "SPI_MOSI/SPI_IO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "159"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -71.12 180)
+					(length 2.54)
+					(name "I2S_MCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "160"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -55.88 180)
+					(length 2.54)
+					(name "SPI_IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "161"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -73.66 180)
+					(length 2.54)
+					(name "I2S_SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "162"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -53.34 180)
+					(length 2.54)
+					(name "SPI_MISO/SPI_IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "163"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -76.2 180)
+					(length 2.54)
+					(name "I2S_SFRM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "164"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -60.96 180)
+					(length 2.54)
+					(name "~{SPI_CS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "165"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -78.74 180)
+					(length 2.54)
+					(name "I2S_TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "166"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -81.28 180)
+					(length 2.54)
+					(name "I2S_RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "168"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -21.59 0)
+					(length 2.54)
+					(name "DDIB_DDC_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "169"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -24.13 0)
+					(length 2.54)
+					(name "DDIB_DDC_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "171"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -85.09 180)
+					(length 2.54)
+					(name "HDA_RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "172"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -97.79 0)
+					(length 2.54)
+					(name "TCP1_DDC_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "173"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -87.63 180)
+					(length 2.54)
+					(name "HDA_BCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "174"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -100.33 0)
+					(length 2.54)
+					(name "TCP1_DDC_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "175"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -90.17 180)
+					(length 2.54)
+					(name "HDA_SYNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "176"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -59.69 0)
+					(length 2.54)
+					(name "TCP0_DDC_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "177"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -92.71 180)
+					(length 2.54)
+					(name "HDA_SDOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "178"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -62.23 0)
+					(length 2.54)
+					(name "TCP0_DDC_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "179"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -95.25 180)
+					(length 2.54)
+					(name "HDA_SDIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "180"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 -17.78 0)
+					(length 2.54)
+					(name "DDIB_HPD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "183"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -100.33 180)
+					(length 2.54)
+					(name "CSI_D_CK+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "184"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 -93.98 0)
+					(length 2.54)
+					(name "TCP1_HPD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "185"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -102.87 180)
+					(length 2.54)
+					(name "CSI_D_CK-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "186"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -40.64 -55.88 0)
+					(length 2.54)
+					(name "TCP0_HPD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "187"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -110.49 180)
+					(length 2.54)
+					(name "CSI_D_D1+/CSI_C_D2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "190"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -30.48 0)
+					(length 2.54)
+					(name "DDIB_AUX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "191"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -113.03 180)
+					(length 2.54)
+					(name "CSI_D_D1-/CSI_C_D2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "192"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -27.94 0)
+					(length 2.54)
+					(name "DDIB_AUX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "193"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -105.41 180)
+					(length 2.54)
+					(name "CSI_D_D0+/CSI_C_D3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "196"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -35.56 0)
+					(length 2.54)
+					(name "DDIB_TX3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "197"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -107.95 180)
+					(length 2.54)
+					(name "CSI_D_D0-/CSI_C_D3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "198"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -33.02 0)
+					(length 2.54)
+					(name "DDIB_TX3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "199"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -116.84 180)
+					(length 2.54)
+					(name "CSI_C_CK+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "202"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -40.64 0)
+					(length 2.54)
+					(name "DDIB_TX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "203"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -119.38 180)
+					(length 2.54)
+					(name "CSI_C_CK-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "204"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -38.1 0)
+					(length 2.54)
+					(name "DDIB_TX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "205"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -127 180)
+					(length 2.54)
+					(name "CSI_C_D1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "208"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -45.72 0)
+					(length 2.54)
+					(name "DDIB_TX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "209"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -129.54 180)
+					(length 2.54)
+					(name "CSI_C_D1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "210"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -43.18 0)
+					(length 2.54)
+					(name "DDIB_TX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "211"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -121.92 180)
+					(length 2.54)
+					(name "CSI_C_D0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "214"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -50.8 0)
+					(length 2.54)
+					(name "DDIB_TX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "215"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -124.46 180)
+					(length 2.54)
+					(name "CSI_C_D0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "216"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -48.26 0)
+					(length 2.54)
+					(name "DDIB_TX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "217"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -124.46 0)
+					(length 2.54)
+					(name "TCP1_TX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "220"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -68.58 0)
+					(length 2.54)
+					(name "TCP0_AUX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "221"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -127 0)
+					(length 2.54)
+					(name "TCP1_TX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "222"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -66.04 0)
+					(length 2.54)
+					(name "TCP0_AUX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "223"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -119.38 0)
+					(length 2.54)
+					(name "TCP1_TXRX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "226"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -73.66 0)
+					(length 2.54)
+					(name "TCP0_TXRX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "227"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -121.92 0)
+					(length 2.54)
+					(name "TCP1_TXRX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "228"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -71.12 0)
+					(length 2.54)
+					(name "TCP0_TXRX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "229"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -114.3 0)
+					(length 2.54)
+					(name "TCP1_TX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "232"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -78.74 0)
+					(length 2.54)
+					(name "TCP0_TX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "233"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -116.84 0)
+					(length 2.54)
+					(name "TCP1_TX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "234"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -76.2 0)
+					(length 2.54)
+					(name "TCP0_TX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "235"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -109.22 0)
+					(length 2.54)
+					(name "TCP1_TXRX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "238"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -83.82 0)
+					(length 2.54)
+					(name "TCP0_TXRX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "239"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -111.76 0)
+					(length 2.54)
+					(name "TCP1_TXRX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "240"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -81.28 0)
+					(length 2.54)
+					(name "TCP0_TXRX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "241"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -104.14 0)
+					(length 2.54)
+					(name "TCP1_AUX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "244"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -88.9 0)
+					(length 2.54)
+					(name "TCP0_TX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "245"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -106.68 0)
+					(length 2.54)
+					(name "TCP1_AUX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "246"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -40.64 -86.36 0)
+					(length 2.54)
+					(name "TCP0_TX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "247"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "250"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "251"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "252"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "253"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "254"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "255"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "256"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "257"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "258"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "259"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 134.62 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "260"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -134.62 90)
+					(length 2.54)
+					(name "Mountinge_Pads"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 289.56 58.42) (xy 289.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2e7924-7620-4d93-8615-72afe648acb0")
+	)
+	(image
+		(at 184.15 38.1)
+		(scale 0.486066)
+		(uuid "ad3cee0c-2712-4d2b-ba26-2155461ac0af")
+		(data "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"
+			"AUlhwfj8bZSoAAAAAElFTkSuQmCC"
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 293.37 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "007e8e4c-6d0d-4fa0-a7b3-9c7bfdc84db0")
+		(property "Reference" "#PWR020"
+			(at 293.37 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VRTC"
+			(at 293.37 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 293.37 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 293.37 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34a16397-b9fd-4857-a92b-1c2efa3d9de8")
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415/fe5dc660-41d1-4789-b603-d0b9dc0bf702"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 289.56 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbc5e2d0-49d1-49f1-aba2-425aec18d715")
+		(property "Reference" "#PWR021"
+			(at 289.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSINK"
+			(at 289.56 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 289.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 289.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dbdad5a-7b8a-4502-b4d1-7352fd5dc810")
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415/fe5dc660-41d1-4789-b603-d0b9dc0bf702"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Latte Panda:LattePanda_Mu")
+		(at 290.83 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e99746c3-d8bd-473e-a8ad-9726e34c8633")
+		(property "Reference" "A1"
+			(at 295.5133 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LattePanda_Mu"
+			(at 295.5133 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Latte Panda:LattePanda_Module_H8.0mm_Horizontal"
+			(at 290.83 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "A micro computing module with x86 processer, RAM and eMMC."
+			(at 290.83 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "232"
+			(uuid "1a4dae31-b67f-4f8b-b23a-beee37e6db27")
+		)
+		(pin "221"
+			(uuid "d1deb576-e4b6-4ea9-b6fd-db44cda672a5")
+		)
+		(pin "246"
+			(uuid "6c2f131d-f1c7-4e53-9a47-bfefbe2cb970")
+		)
+		(pin "234"
+			(uuid "71be4ef6-2513-424d-b324-75d7b2d0c668")
+		)
+		(pin "251"
+			(uuid "14b6784f-716b-4a52-9d65-8000aa2e3207")
+		)
+		(pin "228"
+			(uuid "a7aadf37-7ed2-4d82-9b15-e4b6c5abbe5a")
+		)
+		(pin "254"
+			(uuid "db6348cd-bdfa-464e-8bb6-167e500a6892")
+		)
+		(pin "214"
+			(uuid "a22e941c-6b73-409c-8ae2-a826ccbd18cd")
+		)
+		(pin "215"
+			(uuid "50d99a49-0aac-401d-beb9-20c55f3608dd")
+		)
+		(pin "216"
+			(uuid "3dfa70d1-ee5c-4b75-9883-9d301251b525")
+		)
+		(pin "233"
+			(uuid "b4d3e4f6-087a-47c4-9384-30f20e346a9a")
+		)
+		(pin "238"
+			(uuid "ddd6397f-e7aa-45c3-99c7-f49e2293bd0f")
+		)
+		(pin "211"
+			(uuid "be9b0e87-c5c8-4b60-83d6-a04076cecf03")
+		)
+		(pin "226"
+			(uuid "47ed41c2-179f-48bd-bc52-a5b59783c232")
+		)
+		(pin "235"
+			(uuid "af5e56e1-23e2-4dec-b41a-68994b44a918")
+		)
+		(pin "217"
+			(uuid "5e088b24-c4fa-410e-bcdd-a80936ed01da")
+		)
+		(pin "240"
+			(uuid "b4067a3e-61e7-44bc-ac1e-d5eb8fbb5898")
+		)
+		(pin "227"
+			(uuid "c5ea4945-f12f-4230-9a06-f37c2652cb4d")
+		)
+		(pin "239"
+			(uuid "734be7fe-df66-42e8-8630-f50342339cc9")
+		)
+		(pin "223"
+			(uuid "56c4699f-9ed6-40fe-96fa-b31e2e1b32ac")
+		)
+		(pin "241"
+			(uuid "67e3671f-f098-422f-9407-5af47fd2cf2e")
+		)
+		(pin "222"
+			(uuid "5e2441db-fc04-4582-a2d1-ac5dbace0a33")
+		)
+		(pin "229"
+			(uuid "e70d3923-a294-45ba-95bd-a9018d70de40")
+		)
+		(pin "220"
+			(uuid "f922b260-f894-4e14-bc42-fbc1dad3581a")
+		)
+		(pin "244"
+			(uuid "ab64339c-eb05-47f1-ba3f-90524fb0a244")
+		)
+		(pin "245"
+			(uuid "060c79de-c3ca-4bde-9340-c85c4f3b02f9")
+		)
+		(pin "247"
+			(uuid "99851643-1b63-443c-a844-ce8ee2450b9d")
+		)
+		(pin "250"
+			(uuid "416b4809-147e-4f25-8b50-1ee8ac72897c")
+		)
+		(pin "252"
+			(uuid "c0dc0928-24fc-47a4-83eb-c4e59534cbdc")
+		)
+		(pin "253"
+			(uuid "6ac84468-817d-4703-9c89-38e23bfaea78")
+		)
+		(pin "256"
+			(uuid "a6e2cb94-221a-49f0-aa23-f9d8f55a7a54")
+		)
+		(pin "259"
+			(uuid "a2f44ea9-af42-4494-aa3f-db09b21ab50f")
+		)
+		(pin "258"
+			(uuid "832c4853-29bf-4824-83a2-16569ad2325a")
+		)
+		(pin "MP"
+			(uuid "2f88e8bf-5f58-4070-9c93-bf02a01b630c")
+		)
+		(pin "255"
+			(uuid "0b9deea3-b9b4-4ec6-8166-14de4a13a0b5")
+		)
+		(pin "257"
+			(uuid "2a685261-2f87-4e84-8092-22882e187f26")
+		)
+		(pin "260"
+			(uuid "6e53ea53-f73e-401c-84a5-74fd58862fdb")
+		)
+		(pin "44"
+			(uuid "263c1359-d4e2-4843-a052-5495c309154c")
+		)
+		(pin "41"
+			(uuid "27e07eda-b18a-46e8-b190-232542832494")
+		)
+		(pin "17"
+			(uuid "40cc3018-5ffc-4762-af77-0e09198b4f00")
+		)
+		(pin "80"
+			(uuid "c8549437-d87c-41b4-8946-a7a654ebbbaa")
+		)
+		(pin "86"
+			(uuid "f4238ed0-a98a-4eac-849d-42b27d570efd")
+		)
+		(pin "92"
+			(uuid "5c667883-4d47-4202-a754-cdfcc2a3077b")
+		)
+		(pin "98"
+			(uuid "cfb0e611-4e32-4f24-9445-15691c584457")
+		)
+		(pin "107"
+			(uuid "7b2622ed-9f1e-4163-ad8b-5f48d9a78078")
+		)
+		(pin "53"
+			(uuid "8befcf92-9a16-4de8-98a3-fa1471bdea46")
+		)
+		(pin "20"
+			(uuid "0cad1901-9718-4aea-ba46-bf9efcd4fb15")
+		)
+		(pin "62"
+			(uuid "eb6fec11-9282-4331-a8ef-d907a58ee53f")
+		)
+		(pin "38"
+			(uuid "301fea92-dafe-406f-bb4d-3928bfcd8e38")
+		)
+		(pin "23"
+			(uuid "15442abc-c083-4376-bc11-7c4903f63ab3")
+		)
+		(pin "56"
+			(uuid "8c043700-0952-430d-b814-2e6e93c4ff6d")
+		)
+		(pin "29"
+			(uuid "d4954527-96cb-4b96-8827-7d11aea79948")
+		)
+		(pin "35"
+			(uuid "d091470a-f24f-44a6-93d6-39adbc1cc989")
+		)
+		(pin "26"
+			(uuid "2c4d7378-3e99-41ff-9c4b-d55722822d8f")
+		)
+		(pin "50"
+			(uuid "81e24886-27e7-4411-a285-7507646662d4")
+		)
+		(pin "32"
+			(uuid "461969e6-40fc-4bd3-b79b-28ede2c053ff")
+		)
+		(pin "59"
+			(uuid "4e22d5a3-08aa-43aa-9078-8335d0262953")
+		)
+		(pin "47"
+			(uuid "ab4aaf52-046f-4a9c-af08-46c3be17e47c")
+		)
+		(pin "65"
+			(uuid "9128a52e-21d2-4518-9179-3f5a93b41391")
+		)
+		(pin "71"
+			(uuid "15a3a155-0550-4f15-bb24-b95313fb3fe7")
+		)
+		(pin "14"
+			(uuid "888d3027-25c4-45e4-81bb-932461c02da7")
+		)
+		(pin "74"
+			(uuid "9714b1c4-36c7-461f-8578-aa86b474a5f7")
+		)
+		(pin "77"
+			(uuid "84dcd640-3c82-48d1-b739-39dd8be0623b")
+		)
+		(pin "68"
+			(uuid "50414cff-7a9f-4096-9585-4aeabdcc915c")
+		)
+		(pin "83"
+			(uuid "06cb1f76-a370-4831-a62b-bebc90f14633")
+		)
+		(pin "89"
+			(uuid "1388484e-7e14-4951-a8ce-be3317fff96a")
+		)
+		(pin "95"
+			(uuid "8d222c60-d1f1-4f67-8fb0-0f331645b965")
+		)
+		(pin "101"
+			(uuid "1e631eaf-a08a-4a32-9fd5-5af955de59dd")
+		)
+		(pin "110"
+			(uuid "6cf3cac1-36c2-4968-b8a4-70fb9dc28fca")
+		)
+		(pin "195"
+			(uuid "8dca35de-9d84-47e7-8501-2479cf749c66")
+		)
+		(pin "194"
+			(uuid "633f483b-6b8b-40a4-b0a3-234e174459a6")
+		)
+		(pin "136"
+			(uuid "d0be3510-0be7-4b57-8532-63013ac1d430")
+		)
+		(pin "224"
+			(uuid "332304bc-5cb0-40a3-a867-168d6aa82fe1")
+		)
+		(pin "213"
+			(uuid "fb1b443d-8677-46e6-a80e-0b4c660afe1a")
+		)
+		(pin "231"
+			(uuid "9a4447d5-23d9-4850-ab6f-5c3cba1aea74")
+		)
+		(pin "181"
+			(uuid "e601f2f1-4f22-4bcf-9229-c3b9a3504ff9")
+		)
+		(pin "188"
+			(uuid "7a7233bf-5e8a-4d59-a364-a0a0d85b80d9")
+		)
+		(pin "218"
+			(uuid "4f014667-03f1-4003-9619-b05744803b25")
+		)
+		(pin "189"
+			(uuid "ee64802a-7937-43d8-b37d-2d7bb22560e0")
+		)
+		(pin "201"
+			(uuid "b74db429-df8c-4535-8d74-e622b31c8a4f")
+		)
+		(pin "207"
+			(uuid "1dd33894-9b2a-4154-b58e-40a1f68ea7cf")
+		)
+		(pin "167"
+			(uuid "1ec883fe-6f6f-425c-acd3-2b9a33e4bc34")
+		)
+		(pin "225"
+			(uuid "30cb6f0c-84be-4ed7-9322-012cc7a1a170")
+		)
+		(pin "158"
+			(uuid "261dcf1f-730e-480a-8274-ccdc857d8528")
+		)
+		(pin "237"
+			(uuid "3c216d8f-ee2b-40a3-a969-33760ee002f1")
+		)
+		(pin "212"
+			(uuid "c864d67c-5a85-457f-947c-1a2028131246")
+		)
+		(pin "249"
+			(uuid "7a54733c-69bd-44fe-a6d8-176b9beecbb5")
+		)
+		(pin "116"
+			(uuid "f8d3aeeb-e6f6-465a-9382-35caf2f95f46")
+		)
+		(pin "135"
+			(uuid "db7f668c-e017-4de1-83bb-6cd18dfdc9ba")
+		)
+		(pin "151"
+			(uuid "a2e296b0-de14-40a9-b457-e23926de5325")
+		)
+		(pin "170"
+			(uuid "e096d3b1-8399-40ad-8b75-9fe2f45ecc7b")
+		)
+		(pin "113"
+			(uuid "a4218a40-d579-491c-bb8f-459828890c51")
+		)
+		(pin "182"
+			(uuid "633809a6-6d5c-45fb-b3e6-a27251d75ddc")
+		)
+		(pin "200"
+			(uuid "467ad283-64c3-4dc2-a014-c84d4660304e")
+		)
+		(pin "206"
+			(uuid "53b01a13-7097-4d10-aa79-fd119238b2ed")
+		)
+		(pin "219"
+			(uuid "de447e8f-5198-4cce-8e57-03752860bd03")
+		)
+		(pin "230"
+			(uuid "ca68f479-02fc-41ad-ac7a-96b42d3f6b21")
+		)
+		(pin "236"
+			(uuid "6549c6cb-ae57-4df6-a340-d9fe35aa0c9b")
+		)
+		(pin "242"
+			(uuid "81184bd8-9538-4a8d-9325-e6fc364455a4")
+		)
+		(pin "243"
+			(uuid "be6c51da-d403-420f-bd7d-27f3ece8c494")
+		)
+		(pin "248"
+			(uuid "10c0f608-0124-4976-a7e1-920051172c24")
+		)
+		(pin "25"
+			(uuid "970270e7-e0fa-4df6-ad07-463433483ea6")
+		)
+		(pin "28"
+			(uuid "13e88600-500d-4fd3-baf7-1ca0012164ab")
+		)
+		(pin "31"
+			(uuid "81bcde93-9910-46aa-909e-0c943826f33e")
+		)
+		(pin "34"
+			(uuid "c658ab2d-9145-437a-9900-9322a7c5b218")
+		)
+		(pin "3"
+			(uuid "4b72c460-7cac-402c-b077-66d708eaeec5")
+		)
+		(pin "2"
+			(uuid "b9c17fec-8edc-4bcb-9180-5dd68a58293f")
+		)
+		(pin "5"
+			(uuid "b31ccb22-2116-4e99-85bc-d533781d541d")
+		)
+		(pin "8"
+			(uuid "5b952ea6-48e0-4e30-a087-0425ac7375c0")
+		)
+		(pin "1"
+			(uuid "3f2acbb2-931d-42e1-8546-3b23f170c3be")
+		)
+		(pin "12"
+			(uuid "325138f9-2037-4913-9457-a4c63008a7bb")
+		)
+		(pin "7"
+			(uuid "9ca9e43e-92ca-4196-97a2-9aee6637a59c")
+		)
+		(pin "18"
+			(uuid "949e9155-8577-454e-be85-a19b1eaf4c28")
+		)
+		(pin "13"
+			(uuid "816d7db7-1307-4268-bdcd-d4473107f3f9")
+		)
+		(pin "15"
+			(uuid "860fce90-68f7-4451-8cae-fcea7e1460a4")
+		)
+		(pin "22"
+			(uuid "cf2ebb6f-a052-48b8-af72-8b187962cea0")
+		)
+		(pin "16"
+			(uuid "3fdcda61-cba0-4694-8542-def82f247cc8")
+		)
+		(pin "4"
+			(uuid "724e2377-cf1e-4fe3-b1bf-07eb9c665fae")
+		)
+		(pin "11"
+			(uuid "8616b1ee-6f76-42bb-b054-0922c19d93a8")
+		)
+		(pin "6"
+			(uuid "011d7c0b-7fb3-41b0-8777-d4c198887a63")
+		)
+		(pin "10"
+			(uuid "ea5dbb6a-4aa8-421f-b2a3-db05e876becd")
+		)
+		(pin "19"
+			(uuid "e7073e9a-f529-4dc9-8baf-057496ecaf1a")
+		)
+		(pin "21"
+			(uuid "19a02a86-3ef9-4168-94ab-cc885c9a9e84")
+		)
+		(pin "9"
+			(uuid "01f0a6b7-9024-41f8-8b2d-4602827beaa5")
+		)
+		(pin "24"
+			(uuid "4b10e745-b146-4a71-bd65-ff35f956f777")
+		)
+		(pin "27"
+			(uuid "454dc83f-4cc1-48b0-a4e0-e2e460dcbba2")
+		)
+		(pin "30"
+			(uuid "d6aa6bec-00b1-47ef-a946-4eec387dd789")
+		)
+		(pin "33"
+			(uuid "53e18615-8584-484e-801f-21998df2f26f")
+		)
+		(pin "61"
+			(uuid "0dee5bfd-8a9b-462a-bbc5-780098d595db")
+		)
+		(pin "69"
+			(uuid "50b501d3-007c-4611-a9d7-f1ee9edb53f2")
+		)
+		(pin "72"
+			(uuid "7e3620e6-acfc-4d6a-9029-63a1eb3e50a7")
+		)
+		(pin "73"
+			(uuid "f9265cb2-8214-4766-becc-71a6d5888c72")
+		)
+		(pin "48"
+			(uuid "5027386f-25f6-4474-88e0-c46b277f1996")
+		)
+		(pin "40"
+			(uuid "2efedad1-5bca-4115-b266-01d62be1aba9")
+		)
+		(pin "46"
+			(uuid "2305d777-68eb-4ebe-a4da-0abd0ba8f445")
+		)
+		(pin "52"
+			(uuid "a61a894a-d556-461f-a456-f9d639d39ee6")
+		)
+		(pin "45"
+			(uuid "fbb093cb-cf10-4a09-922e-967c4ed878ea")
+		)
+		(pin "63"
+			(uuid "0a3c0b67-913b-4705-8cf8-dab38f42bd3f")
+		)
+		(pin "39"
+			(uuid "0da77653-5756-4604-a459-f35528b55500")
+		)
+		(pin "49"
+			(uuid "e934a03f-6234-4beb-ad50-11c6d04d36ee")
+		)
+		(pin "64"
+			(uuid "72f7eeaf-0940-4f08-95c2-ae6059d21311")
+		)
+		(pin "51"
+			(uuid "e985ecaf-0ed0-42f3-9100-0c1aecb024e5")
+		)
+		(pin "37"
+			(uuid "39bdefa3-4321-4724-9c95-39318d94111f")
+		)
+		(pin "36"
+			(uuid "b1dfd31f-e73a-4338-8078-2dfc539bccc1")
+		)
+		(pin "43"
+			(uuid "a21d6f42-ab4d-49c4-a297-194151cb0835")
+		)
+		(pin "57"
+			(uuid "2236880b-2745-4f41-9cba-e9c391341470")
+		)
+		(pin "58"
+			(uuid "f46e6ad8-7342-4144-9ae4-65433c0bcdeb")
+		)
+		(pin "60"
+			(uuid "c65390e1-15ac-4f5e-93da-ce94bb9fdab4")
+		)
+		(pin "54"
+			(uuid "7341a15b-c4bf-476f-acb4-fcee6554634e")
+		)
+		(pin "42"
+			(uuid "2cefa04b-9e61-47b4-bd43-7ea375a84ae0")
+		)
+		(pin "55"
+			(uuid "2438be8a-16c5-4a46-8153-2b027b51dbe1")
+		)
+		(pin "66"
+			(uuid "f072ea0f-c672-4063-8077-69bc4a822ca0")
+		)
+		(pin "67"
+			(uuid "8c30d603-859c-49ec-ab82-9a07f0a4a4ca")
+		)
+		(pin "70"
+			(uuid "3a3817ca-de07-4d96-84a8-58abe4806629")
+		)
+		(pin "78"
+			(uuid "4f1e66cf-d5a0-40a0-b9c4-fc90e0bbfc85")
+		)
+		(pin "81"
+			(uuid "3639257d-058d-4e20-a074-746d7ef39583")
+		)
+		(pin "82"
+			(uuid "4305f81b-8fc4-4296-9366-bb30776c914b")
+		)
+		(pin "84"
+			(uuid "adb8724f-120d-4569-9618-13156d45ecdd")
+		)
+		(pin "85"
+			(uuid "a7e8ff2f-e153-49bd-8f16-c97adfc47156")
+		)
+		(pin "76"
+			(uuid "88e489c0-df05-47ef-ac6d-d50fdf9e3293")
+		)
+		(pin "79"
+			(uuid "f282c31e-51fa-41f9-b19a-3ea0120f7f39")
+		)
+		(pin "87"
+			(uuid "867a6a57-0625-4be5-931b-902c44accfed")
+		)
+		(pin "88"
+			(uuid "e1593b49-63ad-41bf-9225-3730dc52c1a0")
+		)
+		(pin "75"
+			(uuid "e8d32e89-f47d-4c82-b802-f7cb88cb6e8b")
+		)
+		(pin "90"
+			(uuid "bd311127-efe8-42c4-bea1-522c211923bf")
+		)
+		(pin "94"
+			(uuid "39cce5d3-5321-4556-b4c1-e84d03aa05be")
+		)
+		(pin "99"
+			(uuid "9817a89b-f3fd-4bfc-9b7f-4331c5e2c237")
+		)
+		(pin "104"
+			(uuid "27214608-3a18-47de-a3c7-70e06cf8dcf8")
+		)
+		(pin "106"
+			(uuid "e9def644-422c-4def-b9d5-d18fa203e6cd")
+		)
+		(pin "111"
+			(uuid "6fe7aae9-e188-4313-8570-49b86f7a32d7")
+		)
+		(pin "96"
+			(uuid "4d9313bf-75dc-4b1d-ba71-38134acc06e9")
+		)
+		(pin "109"
+			(uuid "857fc2f0-43af-4f85-b697-2faa27694c40")
+		)
+		(pin "91"
+			(uuid "f0ddff00-9ecf-4d37-bf53-e44e484329fc")
+		)
+		(pin "93"
+			(uuid "5ae6babc-7859-4315-b739-933cf3feb09e")
+		)
+		(pin "97"
+			(uuid "73d99f62-a5f2-46da-97c4-1fd56f8b0cda")
+		)
+		(pin "102"
+			(uuid "91bd4205-c8fe-4ec3-a4ab-423201d60258")
+		)
+		(pin "100"
+			(uuid "ee9b9d00-1d8d-4c88-abd4-093399fe6a44")
+		)
+		(pin "103"
+			(uuid "b226c989-6534-4203-9a0b-87cffe0b2d54")
+		)
+		(pin "105"
+			(uuid "78e96d1c-de05-4e50-abcf-2ce4a25a4b19")
+		)
+		(pin "108"
+			(uuid "1e33d175-90c0-4ed6-9172-149e28124e9f")
+		)
+		(pin "112"
+			(uuid "1bd911fb-2b5a-495d-b7b9-d55f29337a7a")
+		)
+		(pin "114"
+			(uuid "f8cf746b-36d9-445f-84e9-3850a251ee32")
+		)
+		(pin "115"
+			(uuid "b820db88-a18f-4147-978f-01de090b167f")
+		)
+		(pin "117"
+			(uuid "95bdaab1-c490-4571-b4bf-f8dd4fe75537")
+		)
+		(pin "118"
+			(uuid "3e3eeebb-5240-4fb0-93d2-e19b61a51d87")
+		)
+		(pin "119"
+			(uuid "829ae9e5-8cec-4097-af9a-48ad221de169")
+		)
+		(pin "123"
+			(uuid "3c00d8cc-9338-40ac-9ab0-94a04a4711ee")
+		)
+		(pin "137"
+			(uuid "a0872bdb-a603-46b1-a5dd-d5cdd3da71b6")
+		)
+		(pin "134"
+			(uuid "a69a0dc0-c7d7-4ba2-a7f1-6809e8e4562e")
+		)
+		(pin "144"
+			(uuid "772b4f2f-556b-4713-b414-01eccef4b961")
+		)
+		(pin "147"
+			(uuid "533e48bc-b419-428e-b238-aec4add734fe")
+		)
+		(pin "149"
+			(uuid "d7836874-0e7d-44d4-999b-f8cd385ad953")
+		)
+		(pin "152"
+			(uuid "b63145b6-2712-45a1-a403-cdd476ed47de")
+		)
+		(pin "130"
+			(uuid "158088dd-a360-491d-b15a-09123845b09e")
+		)
+		(pin "128"
+			(uuid "2f5d957a-f967-4d0f-9ef8-480fcd1cca39")
+		)
+		(pin "120"
+			(uuid "0aa595e2-77d9-420d-9c1c-90b38f6b6155")
+		)
+		(pin "121"
+			(uuid "a93e69e2-41a1-407f-a524-306eb39c4478")
+		)
+		(pin "125"
+			(uuid "8591c6de-50d1-4299-be18-d48add8338b8")
+		)
+		(pin "126"
+			(uuid "a952c176-c708-4a6e-b13a-553629fbc164")
+		)
+		(pin "132"
+			(uuid "40c0e313-557c-4df9-8dd6-88c9bbb89c0a")
+		)
+		(pin "122"
+			(uuid "7c837b11-6ddd-4c69-9073-15358aafbe2c")
+		)
+		(pin "127"
+			(uuid "010e46d7-da11-4225-9bb5-b7d45073f153")
+		)
+		(pin "129"
+			(uuid "a5948187-6c67-4361-9d83-218ee4c82d52")
+		)
+		(pin "142"
+			(uuid "e24205ec-d1ea-4166-896c-85740cdc887e")
+		)
+		(pin "146"
+			(uuid "8a6a60f9-8338-47a6-a96e-8f3688097339")
+		)
+		(pin "133"
+			(uuid "22b77b65-4414-4d5d-aee7-f2254068135e")
+		)
+		(pin "131"
+			(uuid "946df9b2-96c1-4090-b2e7-a9d3ee1db8f5")
+		)
+		(pin "140"
+			(uuid "1ed937ab-f08a-40b7-8437-10c6b4c47931")
+		)
+		(pin "143"
+			(uuid "2d4d13b7-20e6-4294-a4d6-2c1e5319ec67")
+		)
+		(pin "138"
+			(uuid "e39b023b-4b3b-4a7d-a300-3a79a1045f2d")
+		)
+		(pin "124"
+			(uuid "fec25c43-8abd-4896-9d0e-5d96a1a667b9")
+		)
+		(pin "139"
+			(uuid "2a8cfc65-03b2-4d3d-ac0c-a2918885a9a9")
+		)
+		(pin "141"
+			(uuid "a67df373-ef8b-4949-8546-4d21de6eaa5c")
+		)
+		(pin "145"
+			(uuid "573562b6-d784-4068-b247-88f1e44a24f0")
+		)
+		(pin "148"
+			(uuid "8ef12e37-4515-44bf-978d-a8894cee8df8")
+		)
+		(pin "150"
+			(uuid "7a7e5ca2-5b58-47e3-99d5-f4174491305b")
+		)
+		(pin "155"
+			(uuid "2f6a70df-ae60-42af-bf3c-e669207aff85")
+		)
+		(pin "175"
+			(uuid "526c8d16-e1e1-4019-8bdf-a23da31c9f67")
+		)
+		(pin "173"
+			(uuid "83595b09-0f55-456e-9423-0f89977fe72e")
+		)
+		(pin "164"
+			(uuid "0bf31761-4af2-4ec2-ab02-08104d07b977")
+		)
+		(pin "185"
+			(uuid "684567cc-4303-48c7-8601-f0ceb61c3fa5")
+		)
+		(pin "183"
+			(uuid "136e92ef-3e3b-4b50-825a-d80de3cb803f")
+		)
+		(pin "165"
+			(uuid "47c3302c-f7e3-4baf-a1c9-58aed4cb0e7f")
+		)
+		(pin "184"
+			(uuid "746aa5c9-d2b7-4351-9b8c-9b8880ffc1b7")
+		)
+		(pin "159"
+			(uuid "801a7a01-7556-4462-9d33-6601cd9f41ef")
+		)
+		(pin "166"
+			(uuid "a6922c2e-95b9-4884-ad97-2d717b74bda2")
+		)
+		(pin "172"
+			(uuid "89f59751-9670-433e-aa96-24bfc886999c")
+		)
+		(pin "157"
+			(uuid "54377e35-9dc8-4c46-a33f-986e61a911d4")
+		)
+		(pin "176"
+			(uuid "eaffb946-2e40-42cc-925e-fc4993d8259e")
+		)
+		(pin "156"
+			(uuid "afd0b550-b76f-44f0-9071-f87c87c37ede")
+		)
+		(pin "160"
+			(uuid "2179b58f-0bcb-4f56-808a-7dc2d14c0788")
+		)
+		(pin "161"
+			(uuid "05ddc023-0030-46ab-b9e0-920ed5703c3d")
+		)
+		(pin "162"
+			(uuid "47f48c01-8553-471c-a4bd-e49c5a755648")
+		)
+		(pin "154"
+			(uuid "ca9d446b-bd2f-40a2-afbc-820abdda4db6")
+		)
+		(pin "163"
+			(uuid "bdd05a57-a61b-42ee-97b2-f87e546a4c18")
+		)
+		(pin "169"
+			(uuid "4a71e642-08ea-48bf-9c0b-109325b33e5f")
+		)
+		(pin "171"
+			(uuid "28ecd679-e71a-45d4-aebb-6ad58ba10a15")
+		)
+		(pin "153"
+			(uuid "6c40bb23-df16-492c-91c1-842336c83e12")
+		)
+		(pin "174"
+			(uuid "8ac508dc-9aca-418b-bd3e-6ac4c0889349")
+		)
+		(pin "168"
+			(uuid "bf68ece6-571c-4431-af2c-e2fc7fcdea45")
+		)
+		(pin "177"
+			(uuid "4e0e2e6a-ae13-48e2-9a4b-b82ff75d32b6")
+		)
+		(pin "178"
+			(uuid "02419ce6-4e30-473f-b55a-328d49630bd2")
+		)
+		(pin "179"
+			(uuid "1277944d-6a7e-4b9b-a576-0b743b03e181")
+		)
+		(pin "180"
+			(uuid "5b6e77c4-e874-4385-b549-02b79b65657d")
+		)
+		(pin "186"
+			(uuid "2225cc06-edfa-451c-8e51-788aef3002a6")
+		)
+		(pin "187"
+			(uuid "d82d96c0-9991-4a7f-a8b7-94e88c2dae80")
+		)
+		(pin "190"
+			(uuid "c6029697-f900-4a56-a4fa-1e5fd3ab635a")
+		)
+		(pin "191"
+			(uuid "ad6bf7bd-75b8-46b7-a7c1-c87d2c7944dd")
+		)
+		(pin "192"
+			(uuid "b1f1d3b7-79db-4fa8-a06b-114402ced51a")
+		)
+		(pin "193"
+			(uuid "c1830b62-cb54-4516-a16e-a8a0dfcb888e")
+		)
+		(pin "210"
+			(uuid "6837d4c2-0960-4782-a0c1-0b2be034aa92")
+		)
+		(pin "208"
+			(uuid "eb804673-4363-4271-87bd-6d3b9c61857f")
+		)
+		(pin "209"
+			(uuid "a841eaa2-c4b6-4461-aea4-09f1dcbbb2c1")
+		)
+		(pin "202"
+			(uuid "7bd616b7-fb33-444c-bec2-9def7c0a05ff")
+		)
+		(pin "199"
+			(uuid "a2a75d36-a5f8-4acb-ba99-c7fe60ccb39b")
+		)
+		(pin "196"
+			(uuid "e3f66cc3-482b-4c10-98d5-bc11a2893115")
+		)
+		(pin "198"
+			(uuid "e1431506-2a11-4683-ae7f-5b2d8d340e2e")
+		)
+		(pin "197"
+			(uuid "eb845c13-e5a5-4ed8-9427-9b2f5bab6cf5")
+		)
+		(pin "203"
+			(uuid "e506e548-2fbc-4eb9-b1d7-e2535ef18156")
+		)
+		(pin "204"
+			(uuid "0071f26c-a86d-4604-b8eb-705e8564e623")
+		)
+		(pin "205"
+			(uuid "d5c32580-a03c-4c07-a9c7-09977a4f54c8")
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415/fe5dc660-41d1-4789-b603-d0b9dc0bf702"
+					(reference "A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

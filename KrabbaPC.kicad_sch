@@ -1,0 +1,204 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a03e9641-007f-4ed5-9772-340ac56aa415")
+	(paper "A4")
+	(title_block
+		(title "KrabbaPC")
+		(date "2026-06-15")
+		(rev "A")
+		(company "KrabbaTek")
+	)
+	(lib_symbols)
+	(sheet
+		(at 179.07 49.53)
+		(size 60.96 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "26f4f3f5-bf64-4c6a-995c-ab43ee1e7322")
+		(property "Sheetname" "Power"
+			(at 179.07 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 179.07 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 49.53)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "69692f74-6a2a-4f8b-ba9f-12c933394526")
+		(property "Sheetname" "Voltage Regulators"
+			(at 49.53 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VolReg.kicad_sch"
+			(at 49.53 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 99.06)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c93f112a-7cda-412f-ac67-4e3040a2c3f0")
+		(property "Sheetname" "Battery"
+			(at 49.53 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Battery.kicad_sch"
+			(at 49.53 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 49.53)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fe5dc660-41d1-4789-b603-d0b9dc0bf702")
+		(property "Sheetname" "SoM"
+			(at 114.3 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SoM.kicad_sch"
+			(at 114.3 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KrabbaPC"
+				(path "/a03e9641-007f-4ed5-9772-340ac56aa415"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
